@@ -1,0 +1,22 @@
+body {
+    background-color: #222;
+}
+
+.birthdate {
+    display: block;
+    width: 50%;
+    margin: auto;
+    padding: 0;
+}
+
+h1, label {
+    display: block;
+    color: whitesmoke;
+    font-family: monospace;
+    text-align: center;
+    font-size: 200%;
+}
+
+h1 {
+    font-size: 400%;
+}
